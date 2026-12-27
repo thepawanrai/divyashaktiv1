@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 920" width="800" height="920" role="img" aria-label="Sacred Lotus and Celestial Symbolism Plate">
+  <defs>
+    <linearGradient id="mahoganyField" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3E1408"/>
+      <stop offset="60%" stop-color="#2A0D05"/>
+      <stop offset="100%" stop-color="#1D0803"/>
+    </linearGradient>
+    <radialGradient id="saffronAura" cx="50%" cy="44%" r="46%">
+      <stop offset="0%" stop-color="#F4B400" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#C8962E" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#2A0D05" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F9D56E"/>
+      <stop offset="50%" stop-color="#F4B400"/>
+      <stop offset="100%" stop-color="#C8962E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Deep Mahogany Editorial Field -->
+  <rect width="800" height="920" fill="url(#mahoganyField)"/>
+  <rect width="800" height="920" fill="url(#saffronAura)"/>
+
+  <!-- Double Hairline Editorial Frame -->
+  <rect x="28" y="28" width="744" height="864" fill="none" stroke="#C8962E" stroke-opacity="0.42" stroke-width="1"/>
+  <rect x="40" y="40" width="720" height="840" fill="none" stroke="#C8962E" stroke-opacity="0.2" stroke-width="1"/>
+
+  <!-- Subtle Constellation Geometry Inspired by Brand Mark -->
+  <g stroke="#F8F1DA" stroke-opacity="0.32" stroke-width="1.2" fill="none">
+    <polyline points="420,120 390,235 280,310 340,420 510,415 445,565 400,670"/>
+    <line x1="390" y1="235" x2="520" y2="295"/>
+    <circle cx="420" cy="120" r="2.5" fill="#F8F1DA" fill-opacity="0.7"/>
+    <circle cx="390" cy="235" r="2.5" fill="#F8F1DA" fill-opacity="0.7"/>
+    <circle cx="280" cy="310" r="2.5" fill="#F8F1DA" fill-opacity="0.6"/>
+    <circle cx="520" cy="295" r="2.5" fill="#F8F1DA" fill-opacity="0.6"/>
+    <circle cx="400" cy="670" r="5" fill="#FDF3D1" fill-opacity="0.9"/>
+  </g>
+
+  <!-- Concentric Sacred Circles -->
+  <g fill="none" stroke="url(#goldStroke)">
+    <circle cx="400" cy="410" r="238" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="400" cy="410" r="218" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="4 8"/>
+    <circle cx="400" cy="410" r="168" stroke-opacity="0.75" stroke-width="1.5"/>
+    <circle cx="400" cy="410" r="118" stroke-opacity="0.4" stroke-width="1"/>
+  </g>
+
+  <!-- Architectural Octagram / Geometric Altar -->
+  <g transform="translate(400 410)" fill="none" stroke="#F4B400" stroke-opacity="0.45" stroke-width="1.2">
+    <rect x="-118" y="-118" width="236" height="236"/>
+    <rect x="-118" y="-118" width="236" height="236" transform="rotate(45)"/>
+  </g>
+
+  <!-- Stylized Sacred Lotus Crest (Harmonizing with Logo Padma) -->
+  <g transform="translate(400 415)" stroke="#5D1F0D" stroke-width="2">
+    <!-- Outer Petals -->
+    <path d="M0,-95 C26,-62 28,-22 0,18 C-28,-22 -26,-62 0,-95 Z" fill="#FDF3D1"/>
+    <path d="M-12,15 C-55,-20 -78,-55 -76,-82 C-42,-68 -16,-34 -6,15 Z" fill="#F8E7B4"/>
+    <path d="M12,15 C55,-20 78,-55 76,-82 C42,-68 16,-34 6,15 Z" fill="#F8E7B4"/>
+    <path d="M-20,18 C-78,2 -112,-24 -120,-52 C-78,-48 -42,-22 -12,18 Z" fill="#F4B400"/>
+    <path d="M20,18 C78,2 112,-24 120,-52 C78,-48 42,-22 12,18 Z" fill="#F4B400"/>
+    <path d="M-24,22 C-85,22 -124,10 -138,-12 C-98,-18 -56,-2 -18,22 Z" fill="#E3A100"/>
+    <path d="M24,22 C85,22 124,10 138,-12 C98,-18 56,-2 18,22 Z" fill="#E3A100"/>
+    <!-- Foundation Bar -->
+    <rect x="-86" y="34" width="172" height="10" fill="#F4B400" stroke="#5D1F0D" stroke-width="1.5"/>
+    <!-- Vermilion Bindu Center -->
+    <circle cx="0" cy="-28" r="7" fill="#C8231A" stroke="#5D1F0D" stroke-width="1.5"/>
+  </g>
+
+  <!-- Editorial Plate Caption -->
+  <line x1="250" y1="732" x2="550" y2="732" stroke="#C8962E" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="400" y="772" text-anchor="middle" fill="#FDF3D1" font-family="Georgia, serif" font-size="22" letter-spacing="3">NITIKA WEALTH RITUALS</text>
+  <text x="400" y="806" text-anchor="middle" fill="#E5C883" font-family="Arial, sans-serif" font-size="13" letter-spacing="2.5">SIGILS · ENN MANTRA · RITUAL TOOLS · ATTUNEMENT</text>
+</svg>

@@ -1,0 +1,19 @@
+# ============================================================================
+# GYANKUL OCCULT WORLD - ROOT APACHE ROUTER FOR FULL-REPO PHP DEPLOYMENTS
+# Routes requests seamlessly to public_html/ while blocking dev preview files
+# ============================================================================
+
+Options -Indexes -MultiViews
+DirectoryIndex index.php index.html
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Block AI Studio preview / build / database / private folders from HTTP access
+    RewriteRule ^(src|node_modules|database|private_uploads|google-apps-script|\.git|\.aistudio)(/|$) - [F,L]
+    RewriteRule ^(package\.json|bun\.lock|tsconfig\.json|vite\.config\.ts|\.env.*|metadata\.json|HOSTINGER_DEPLOYMENT_GUIDE\.md)$ - [F,L]
+
+    # Internally serve the pure PHP website from public_html/
+    RewriteCond %{REQUEST_URI} !^/public_html/
+    RewriteRule ^(.*)$ public_html/$1 [L]
+</IfModule>

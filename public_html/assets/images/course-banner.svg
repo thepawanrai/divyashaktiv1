@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Nitika Wealth Ritual Course | Gyankul Occult World">
+  <defs>
+    <linearGradient id="ogBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3E1509"/>
+      <stop offset="100%" stop-color="#220A04"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#ogBg)"/>
+  <rect x="32" y="32" width="1136" height="566" fill="none" stroke="#F4B400" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="950" cy="315" r="190" fill="#F4B400" fill-opacity="0.08" stroke="#F4B400" stroke-opacity="0.35" stroke-width="1.2"/>
+  <text x="90" y="170" fill="#F4B400" font-family="Arial, sans-serif" font-size="20" letter-spacing="4">GYANKUL OCCULT WORLD</text>
+  <text x="90" y="270" fill="#FAF7F0" font-family="Georgia, serif" font-size="60">Nitika Wealth</text>
+  <text x="90" y="345" fill="#FAF7F0" font-family="Georgia, serif" font-size="60">Ritual Course</text>
+  <line x1="90" y1="392" x2="540" y2="392" stroke="#C8962E" stroke-width="1.5"/>
+  <text x="90" y="445" fill="#FDF3D1" font-family="Arial, sans-serif" font-size="24">Professional Occult Science Masterclass</text>
+  <text x="90" y="505" fill="#F4B400" font-family="Arial, sans-serif" font-size="26" font-weight="bold">Starts 27 November 2026 · Hindi · Fee: ₹1,391</text>
+</svg>

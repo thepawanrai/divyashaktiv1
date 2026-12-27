@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+public_html/config.local.php
+private_uploads/google-service-account.json
+private_uploads/leads-fallback.jsonl
+private_uploads/receipts/*
+!private_uploads/.htaccess

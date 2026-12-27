@@ -1,0 +1,43 @@
+# ============================================================================
+# GYANKUL OCCULT WORLD - HOSTINGER APACHE SECURITY & ROUTING RULES
+# ============================================================================
+
+Options -Indexes -MultiViews
+ServerSignature Off
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+</IfModule>
+
+# Block direct HTTP access to sensitive configuration and PHP include files
+<FilesMatch "^(config\.php|config\.local\.php|config\.local\.example\.php|\.env|\.htaccess|schema\.sql|HOSTINGER_DEPLOYMENT_GUIDE\.md)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Block direct web access to includes/
+    RewriteRule ^includes/ - [F,L]
+    # Block direct web access to private uploads, database schema, and Apps Script folders
+    RewriteRule ^(private_uploads|database|google-apps-script)/ - [F,L]
+</IfModule>
+
+# Cache static assets for fast mobile load
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css "access plus 14 days"
+    ExpiresByType application/javascript "access plus 14 days"
+    ExpiresByType image/jpeg "access plus 30 days"
+    ExpiresByType image/png "access plus 30 days"
+    ExpiresByType image/webp "access plus 30 days"
+    ExpiresByType image/svg+xml "access plus 30 days"
+</IfModule>

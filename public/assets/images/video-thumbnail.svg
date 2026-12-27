@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Nitika Wealth Ritual Course Introduction Thumbnail">
+  <defs>
+    <linearGradient id="vslBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#351107"/>
+      <stop offset="55%" stop-color="#220A04"/>
+      <stop offset="100%" stop-color="#140502"/>
+    </linearGradient>
+    <radialGradient id="vslGlow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#F4B400" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#140502" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#vslBg)"/>
+  <rect width="1280" height="720" fill="url(#vslGlow)"/>
+  <rect x="36" y="36" width="1208" height="648" fill="none" stroke="#C8962E" stroke-opacity="0.35" stroke-width="1"/>
+
+  <!-- Geometric Altar Watermark Lines (subtle structural motif) -->
+  <g stroke="#C8962E" stroke-opacity="0.18" fill="none" stroke-width="1">
+    <circle cx="640" cy="360" r="240"/>
+    <circle cx="640" cy="360" r="190" stroke-dasharray="3 7"/>
+    <rect x="470" y="190" width="340" height="340" transform="rotate(45 640 360)"/>
+  </g>
+
+  <text x="640" y="210" text-anchor="middle" fill="#F4B400" font-family="Arial, sans-serif" font-size="14" letter-spacing="4">GYANKUL OCCULT WORLD</text>
+  <text x="640" y="275" text-anchor="middle" fill="#FAF7F0" font-family="Georgia, serif" font-size="46">Nitika Wealth Ritual Course</text>
+  <text x="640" y="515" text-anchor="middle" fill="#E5C883" font-family="Arial, sans-serif" font-size="17" letter-spacing="1.5">4 Live Classes · Hindi · Curriculum, Practices &amp; Ritual Tools Overview</text>
+</svg>
